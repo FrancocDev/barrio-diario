@@ -54,6 +54,11 @@ Default bbox (west,south,east,north): `-58.460,-34.600,-58.390,-34.555`.
 - **Overture places are imperfect.** Categories and coverage vary; confidence filtering helps but duplicates remain.
 - **No account, no listings, no prices.** Intentionally not a full housing search — just the amenity question renters ask before opening ZonaProp.
 
+## Live app
+
+- Repo: https://github.com/FrancocDev/barrio-diario
+- GitHub Pages (after enabling Pages → Deploy from branch `gh-pages`): https://francocdev.github.io/barrio-diario/
+
 ## Repo layout
 
 - `src/` — React app (map, priorities, ranking, compare)
