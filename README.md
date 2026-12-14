@@ -53,3 +53,9 @@ Default bbox (west,south,east,north): `-58.460,-34.600,-58.390,-34.555`.
 - **Density, not travel-time isochrones.** Walk-shed routing would be richer but needs a road graph and more engineering than this take-home should swallow.
 - **Overture places are imperfect.** Categories and coverage vary; confidence filtering helps but duplicates remain.
 - **No account, no listings, no prices.** Intentionally not a full housing search — just the amenity question renters ask before opening ZonaProp.
+
+## Repo layout
+
+- `src/` — React app (map, priorities, ranking, compare)
+- `public/data/` — shipped GeoJSON used at runtime
+- `scripts/` — Overture download + dataset build pipeline
