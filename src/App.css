@@ -1,13 +1,14 @@
 :root {
-  --ink: #0b1f2a;
-  --ink-soft: #243b48;
-  --paper: #f3efe6;
-  --paper-deep: #e7e0d2;
-  --panel: rgba(243, 239, 230, 0.92);
-  --signal: #d2641a;
-  --teal: #1f7a6c;
-  --line: rgba(11, 31, 42, 0.12);
-  --shadow: 0 18px 40px rgba(11, 31, 42, 0.12);
+  --ink: #10233a;
+  --ink-soft: #2a4058;
+  --paper: #e9eef2;
+  --paper-deep: #d8e1e8;
+  --panel: rgba(244, 248, 250, 0.94);
+  --signal: #0f7a6b;
+  --teal: #0f7a6b;
+  --amber: #b8860b;
+  --line: rgba(16, 35, 58, 0.12);
+  --shadow: 0 18px 40px rgba(16, 35, 58, 0.12);
   --radius: 18px;
   --font-display: 'Fraunces', 'Iowan Old Style', Georgia, serif;
   --font-body: 'Sora', 'Avenir Next', 'Segoe UI', sans-serif;
@@ -28,9 +29,9 @@ body {
   font-family: var(--font-body);
   color: var(--ink);
   background:
-    radial-gradient(circle at 12% 8%, rgba(210, 100, 26, 0.16), transparent 34%),
-    radial-gradient(circle at 88% 0%, rgba(31, 122, 108, 0.18), transparent 28%),
-    linear-gradient(160deg, #f7f3ea 0%, #ebe4d6 48%, #e2d8c6 100%);
+    radial-gradient(circle at 10% 0%, rgba(15, 122, 107, 0.16), transparent 36%),
+    radial-gradient(circle at 92% 8%, rgba(184, 134, 11, 0.14), transparent 30%),
+    linear-gradient(165deg, #f4f8fa 0%, #e7eef3 55%, #dce6ee 100%);
 }
 
 button,
@@ -89,8 +90,8 @@ input {
 .hero-aside {
   align-self: end;
   padding: 1rem 1.1rem;
-  border-left: 3px solid var(--signal);
-  background: linear-gradient(135deg, rgba(255, 255, 255, 0.45), transparent);
+  border-left: 3px solid var(--amber);
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.55), transparent);
   animation: fade-in 900ms ease both;
 }
 
@@ -162,8 +163,8 @@ input {
   height: 2rem;
   margin: 0 auto;
   border-radius: 50%;
-  border: 3px solid rgba(11, 31, 42, 0.15);
-  border-top-color: var(--signal);
+  border: 3px solid rgba(16, 35, 58, 0.15);
+  border-top-color: var(--teal);
   animation: spin 0.8s linear infinite;
 }
 
@@ -186,7 +187,7 @@ input {
   width: 5.5rem;
   height: 0.45rem;
   border-radius: 999px;
-  background: linear-gradient(90deg, #a33b2c, #c9852a, #1f7a6c);
+  background: linear-gradient(90deg, #8f3b4a, #b8860b, #0f7a6b);
 }
 
 .side-panel {
@@ -271,7 +272,7 @@ input {
 
 input[type='range'] {
   width: 100%;
-  accent-color: var(--signal);
+  accent-color: var(--teal);
 }
 
 .empty-state h2 {
@@ -315,7 +316,7 @@ input[type='range'] {
 
 .ghost:hover,
 .ranking button:hover {
-  border-color: rgba(210, 100, 26, 0.45);
+  border-color: rgba(15, 122, 107, 0.45);
   color: var(--ink);
 }
 
@@ -324,7 +325,7 @@ input[type='range'] {
   margin-top: 0.85rem;
   padding: 0.75rem 0.85rem;
   border-radius: 12px;
-  background: rgba(210, 100, 26, 0.1);
+  background: rgba(15, 122, 107, 0.1);
 }
 
 .compare-card {
@@ -503,7 +504,7 @@ input[type='range'] {
 
   .hero-aside {
     border-left: 0;
-    border-top: 3px solid var(--signal);
+    border-top: 3px solid var(--amber);
   }
 
   .map-column,

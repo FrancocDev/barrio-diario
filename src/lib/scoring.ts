@@ -61,11 +61,11 @@ export function compositeScore(
 }
 
 export function scoreColor(score: number): string {
-  if (score >= 80) return '#1F7A6C'
-  if (score >= 65) return '#3B9B88'
-  if (score >= 50) return '#C9852A'
-  if (score >= 35) return '#D1642E'
-  return '#A33B2C'
+  if (score >= 80) return '#0F7A6B'
+  if (score >= 65) return '#2E9A88'
+  if (score >= 50) return '#B8860B'
+  if (score >= 35) return '#C26A2E'
+  return '#8F3B4A'
 }
 
 export function scoreLabel(score: number): string {

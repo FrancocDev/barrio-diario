@@ -54,7 +54,7 @@ describe('score helpers', () => {
   it('maps score bands to labels and colors', () => {
     expect(scoreLabel(85)).toMatch(/Excellent/i)
     expect(scoreLabel(40)).toMatch(/Thin/i)
-    expect(scoreColor(90)).toBe('#1F7A6C')
-    expect(scoreColor(20)).toBe('#A33B2C')
+    expect(scoreColor(90)).toBe('#0F7A6B')
+    expect(scoreColor(20)).toBe('#8F3B4A')
   })
 })
