@@ -1,3 +1,4 @@
+import { publicAssetUrl } from './publicUrl'
 import type { AmenitiesCollection, BarriosCollection } from './types'
 
 export class DataLoadError extends Error {
@@ -8,7 +9,7 @@ export class DataLoadError extends Error {
 }
 
 export async function loadBarrios(): Promise<BarriosCollection> {
-  const res = await fetch('/data/barrios.geojson')
+  const res = await fetch(publicAssetUrl('data/barrios.geojson'))
   if (!res.ok) {
     throw new DataLoadError(`Could not load barrios (${res.status})`)
   }
@@ -16,7 +17,7 @@ export async function loadBarrios(): Promise<BarriosCollection> {
 }
 
 export async function loadAmenities(): Promise<AmenitiesCollection> {
-  const res = await fetch('/data/amenities.geojson')
+  const res = await fetch(publicAssetUrl('data/amenities.geojson'))
   if (!res.ok) {
     throw new DataLoadError(`Could not load amenities (${res.status})`)
   }

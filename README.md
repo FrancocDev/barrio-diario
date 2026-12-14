@@ -56,8 +56,7 @@ Default bbox (west,south,east,north): `-58.460,-34.600,-58.390,-34.555`.
 
 ## Live app
 
-- Repo: https://github.com/FrancocDev/barrio-diario
-- GitHub Pages (after enabling Pages → Deploy from branch `gh-pages`): https://francocdev.github.io/barrio-diario/
+https://francocdev.github.io/barrio-diario/
 
 ## Repo layout
 
